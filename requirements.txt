@@ -7,3 +7,4 @@ pyarrow
 xgboost
 shap
 matplotlib
+dash
