@@ -4,3 +4,6 @@ scikit-learn
 jupyter
 plotly
 pyarrow
+xgboost
+shap
+matplotlib
